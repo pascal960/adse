@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADSE2509 Demosite - HTML Multimedia</title>
+    <link rel="stylesheet" href="../css/main.css"/>
+</head>
+<body>
+    <nav id="main-nav">
+        <div id="menu-toggle">
+            <div class="hamburger-line"></div>
+            <div class="hamburger-line"></div>
+            <div class="hamburger-line"></div>
+        </div>
+
+        <ul id="nav-menu">
+            <li><a href="../index.html">Home</a></li>
+            
+            <li><a href="text-formatting.html">Text Formatting</a></li>
+            <li><a href="lists.html">Lists</a></li>
+            <li><a href="links.html">Links</a></li>
+            <li><a href="tables.html">Tables</a></li> <li><a href="forms.html">Forms</a></li>   <li><a href="multimedia.html">Multimedia</a></li> <li><a href="../images/images.html">Images</a></li>
+            
+            <li><a href="page_layout.html">Page Layouts</a></li>
+            
+            <li><a href="#">CSS</a>
+                <ul>
+                    <li><a href="css_pages/animation.html">Animation</a></li>
+                    <li><a href="css_pages/transformations.html">Transformations</a></li>
+                    <li><a href="css_pages/transitions.html">Transitions</a></li>
+                </ul>
+            </li>
+             <li><a href="#">JS</a>
+                <ul>
+                    <li><a href="../js_pages/js-intro.html">JS Intro</a></li>
+                    <li><a href="../js_pages/js-selection.html">JS Selection</a></li>
+                    <li><a href="../js_pages/">Js Calculator</a></li>
+                    <li><a href="../js_pages/">Js Objects</a></li>
+                    <li><a href="../js_pages/">Js Local Storage</a></li>
+                    <li><a href="../js_pages/">Canvas Line</a></li>
+                    <li><a href="../js_pages/">Canvas Arc</a></li>
+                    <li><a href="../js_pages/">Canvas Circle</a></li>
+                </ul>
+            </li>
+            <li><a href="#">JS</a>
+                <ul>
+                    <li><a href="../js_pages/">Canvas Line</a></li>
+                    <li><a href="../js_pages/">Canvas Arc</a></li>
+                    <li><a href="../js_pages/">Canvas Circle</a></li>
+                </ul>
+            </li>
+        </ul> 
+    </nav>
+    
+ <div id="container">
+        <!-- Links to our social media handles -->
+        <h2 class="social-heading">Follow us on social media</h2>
+            <div class="social-heading">
+                <a href="#" target="_blank" title="Youtube">Youtube</a>
+                <a href="#" target="_blank" title="LinkedIn">LinkedIn</a>
+                <a href="#" target="_blank" title="Instagram">Instagram</a>
+                <a href="#" target="_blank" title="TikTok">TikTok</a>
+                <a href="#" target="_blank" title="Facebook">Facebook</a>
+                <a href="#" target="_blank" title="Twitter">Twitter</a>
+            </div>   
+        
+
+
+    <h1 class="page-heading">
+        HTML Multimedia
+        <span class="page-heading-underline"></span>
+    </h1>
+       
+    <p>This page illustrates how to embedd html5 audio and
+         video in your webpage.</p>
+    <h2 class="section-heading">HTML5 Audio</h2>
+    <p>Audio refers to the sound recording of music, voice or some other sounds. 
+            Below is a demonstration od embedding an audio file.</p>
+    <audio preload="auto" controls muted>
+        <source src="../assets/#" type="audio"/>
+        <p>Please use a different browser or upgrade your current one 
+           to listen to the audio</p>
+    </audio>
+   <h2 class="section-heading">HTML5 video</h2>
+   <p>Video refers moving images accompanied by sound. Below is a video</p>
+   <video title="caption" preload="metadata" controls muted>
+    <source src="../assets/#" type="video/mp4"/>
+    <p>Please use a different browser or upgrade your current one 
+       to watch this video</p>
+   </video>
+  
+    <footer class="page-footer">
+        ADSE2509 Copyright 2025 - &copy;
+        <span id="currYear"></span><br>
+        Designed by
+        <a href="https://TekaDesigns.example" target="_blank">TekaDesigns</a>
+            Adan Designs
+        </a>
+    </footer>
+ 
+</div>
+ 
+<script>
+    document.getElementById("currYear").textContent =
+        new Date().getFullYear();
+</script>
+ 
+</body>
+</html>
